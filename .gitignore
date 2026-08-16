@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 测试缓存
+.pytest_cache/
+
+# 本地大目录 / 二进制资料（不入库）
+# 旧版本归档
+archive/
+# CodeBuddy 工作区（含 skills 副本）
+.codebuddy/
+# 原始素材（docx / 图片）
+resource/
+# 示例及其生成产物
+examples/
+# 测试 / 示例资料（含 targets 模板，另行管理）
+tests/
+
+# 生成的文档与数据
+output/
+*.temp_*.docx
+*.tmp_insert_*.docx
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器个人配置
+.vscode/
+
+# 临时文件
+temp/
+
+AGENTS.md

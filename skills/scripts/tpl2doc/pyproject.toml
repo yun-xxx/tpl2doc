@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tpl2doc"
+version = "2.0.1"
+description = "低代码 Word/PPT 文档自动化生成平台：配置 YAML + Content 资料驱动，三层架构（CLI / 调度 / 解析·生成）"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "tpl2doc" }]
+dependencies = [
+    "python-docx>=0.8.11",
+    "pywin32>=305",
+    "lxml>=4.9.0",
+    "PyYAML>=6.0",
+    "tomli>=2.0; python_version < '3.11'",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.scripts]
+tpl2doc = "cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

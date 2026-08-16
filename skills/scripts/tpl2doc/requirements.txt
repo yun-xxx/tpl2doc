@@ -1,0 +1,4 @@
+# tpl2doc 技能包内副本的运行依赖（与 pyproject.toml 保持一致）
+python-docx>=0.8.11
+pywin32>=305
+lxml>=4.9.0
