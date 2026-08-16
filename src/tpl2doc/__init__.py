@@ -24,7 +24,7 @@ from .errors import (
     DuplicateVariableError,
 )
 
-__version__ = "2.0.1"
+__version__ = "1.0.1"
 __all__ = [
     "TargetManager",
     "DocgenError",

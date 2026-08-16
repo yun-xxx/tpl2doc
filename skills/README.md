@@ -5,13 +5,13 @@
 ## 包结构
 
 ```
-tpl2doc-skill-pack-2.0.1/           ← 技能包根（整体拷贝到目标项目的技能目录）
+tpl2doc-skill-pack-1.0.1/           ← 技能包根（整体拷贝到目标项目的技能目录）
 ├── README.md                       # 本说明
 ├── scripts/
 │   └── tpl2doc/                    # ★ tpl2doc 项目打包副本（共享脚本，3 个 skill 共用）
 │       ├── tpl2doc.py              #   启动入口：免安装直接运行（python tpl2doc.py <子命令>）
 │       ├── src/                    #   项目源码副本（cli.py + tpl2doc/{parser,builder} 三层架构）
-│       ├── pyproject.toml          #   对应 tpl2doc 2.0.1
+│       ├── pyproject.toml          #   对应 tpl2doc 1.0.1
 │       └── requirements.txt        #   运行依赖（python-docx / pywin32 / lxml / PyYAML）
 ├── make-target/SKILL.md            # Skill 1：把完整 Word 文档做成 target
 ├── make-content/SKILL.md           # Skill 2：根据 config + 示例制作新主题 Content
@@ -48,4 +48,4 @@ tpl2doc <子命令> ...                                # 目标电脑已安装�
 
 ## 版本
 
-- 技能包 `tpl2doc-skill-pack` 2.0.1，对应 tpl2doc **2.0.1**（模板驱动的低代码 Word/PPT 文档自动化生成平台）
+- 技能包 `tpl2doc-skill-pack` 1.0.1，对应 tpl2doc **1.0.1**（模板驱动的低代码 Word/PPT 文档自动化生成平台）

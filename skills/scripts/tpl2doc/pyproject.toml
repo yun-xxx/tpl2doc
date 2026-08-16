@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tpl2doc"
-version = "2.0.1"
+version = "1.0.1"
 description = "低代码 Word/PPT 文档自动化生成平台：配置 YAML + Content 资料驱动，三层架构（CLI / 调度 / 解析·生成）"
 readme = "README.md"
 requires-python = ">=3.9"
